@@ -8,7 +8,7 @@ uint8_t eeAddress = 0;
 template <typename T> void EEPROMWrite(int startAddr, const T &value) {
 	const byte *ptr = (const byte *)(const void *)&value;
 	for (unsigned i = 0; i < sizeof(value); i++) {
-		EEPROM.update(startAddr++, *ptr++);
+		// EEPROM.update(startAddr++, *ptr++);
 	}
 }
 

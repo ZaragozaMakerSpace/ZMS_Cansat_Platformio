@@ -8,6 +8,11 @@
 #include "src_adaimu/main.cpp"
 #endif
 
+#ifdef ESP32_ILYOS
+#include "src_ilyos/main.cpp"
+#endif
+
+
 #ifdef IMU
 #include "src_imu/main.cpp"
 #endif
